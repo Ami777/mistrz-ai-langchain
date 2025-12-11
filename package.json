@@ -8,7 +8,7 @@
   },
   "dependencies": {
     "@huggingface/inference": "2",
-    "langchain": "^0.1.9"
+    "langchain": "^0.2.19"
   },
   "devDependencies": {
     "typescript": "^5.3.3"
